@@ -21,15 +21,11 @@
     </tr>
     <tr>
       <td><code>🧠 APPLIED AI</code></td>
-      <td><code>Neural network optimization & deep learning models</code></td>
+      <td><code>Neural network optimization and deep learning models</code></td>
     </tr>
     <tr>
       <td><code>🛡️ WEB3 SEC</code></td>
-      <td><code>Smart contract protocol audits & exploit reporting</code></td>
-    </tr>
-    <tr>
-      <td><code>🔐 ZK & PQC</code></td>
-      <td><code>STARK provers (Winterfell/Rust) & post-quantum standards</code></td>
+      <td><code>Smart contract protocol audits and exploit reporting</code></td>
     </tr>
     <tr>
       <td><code>📁 AUDITS</code></td>
@@ -46,7 +42,7 @@
 
 # Tech Stack
 
-### Smart Contract Security & Protocols
+### Smart Contract Security and Protocols
 <p align="left">
   <img src="https://img.shields.io/badge/Solidity-000000?style=for-the-badge&logo=solidity&logoColor=00FF66" />
   <img src="https://img.shields.io/badge/Foundry-000000?style=for-the-badge&logo=ethereum&logoColor=00FF66" />
@@ -54,21 +50,11 @@
   <img src="https://img.shields.io/badge/IPFS-000000?style=for-the-badge&logo=ipfs&logoColor=00FF66" />
 </p>
 
-### Zero-Knowledge & Post-Quantum Cryptography
-<p align="left">
-  <img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=00FF66" />
-  <img src="https://img.shields.io/badge/ZK--STARKs-000000?style=for-the-badge&logo=matrix&logoColor=00FF66" />
-  <img src="https://img.shields.io/badge/Winterfell-000000?style=for-the-badge&logo=meta&logoColor=00FF66" />
-  <img src="https://img.shields.io/badge/ML--DSA--87-000000?style=for-the-badge&logo=security&logoColor=00FF66" />
-  <img src="https://img.shields.io/badge/ML--KEM--768-000000?style=for-the-badge&logo=shield&logoColor=00FF66" />
-</p>
-
 ### AI
 <p align="left">
   <img src="https://img.shields.io/badge/Python-000000?style=for-the-badge&logo=python&logoColor=00FF66" />
   <img src="https://img.shields.io/badge/PyTorch-000000?style=for-the-badge&logo=pytorch&logoColor=00FF66" />
   <img src="https://img.shields.io/badge/TensorFlow-000000?style=for-the-badge&logo=tensorflow&logoColor=00FF66" />
-  <img src="https://img.shields.io/badge/Scikit--Learn-000000?style=for-the-badge&logo=scikit-learn&logoColor=00FF66" />
   <img src="https://img.shields.io/badge/Weights_%26_Biases-000000?style=for-the-badge&logo=weightsandbiases&logoColor=00FF66" />
 </p>
 
@@ -81,7 +67,7 @@
   <img src="https://img.shields.io/badge/TailwindCSS-000000?style=for-the-badge&logo=tailwindcss&logoColor=00FF66" />
 </p>
 
-### Backend & Databases
+### Backend and Databases
 <p align="left">
   <img src="https://img.shields.io/badge/Java-000000?style=for-the-badge&logo=java&logoColor=00FF66" />
   <img src="https://img.shields.io/badge/Node.js-000000?style=for-the-badge&logo=nodedotjs&logoColor=00FF66" />
