@@ -28,6 +28,10 @@
       <td><code>Smart contract protocol audits and exploit reporting</code></td>
     </tr>
     <tr>
+      <td><code>🔐 ZK & PQC</code></td>
+      <td><code>STARK provers (Winterfell/Rust) and post-quantum standards</code></td>
+    </tr>
+    <tr>
       <td><code>📁 AUDITS</code></td>
       <td><code><a href="https://thomasheim11.github.io/ThomasHeim/"><font color="#00FF66">thomasheim11.github.io/ThomasHeim</font></a></code></td>
     </tr>
@@ -48,6 +52,13 @@
   <img src="https://img.shields.io/badge/Foundry-000000?style=for-the-badge&logo=ethereum&logoColor=00FF66" />
   <img src="https://img.shields.io/badge/Hardhat-000000?style=for-the-badge&logo=hardhat&logoColor=00FF66" />
   <img src="https://img.shields.io/badge/IPFS-000000?style=for-the-badge&logo=ipfs&logoColor=00FF66" />
+</p>
+
+### Zero-Knowledge and Post-Quantum Cryptography
+<p align="left">
+  <img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=00FF66" />
+  <img src="https://img.shields.io/badge/ZK--STARKs-000000?style=for-the-badge&logo=matrix&logoColor=00FF66" />
+  <img src="https://img.shields.io/badge/Winterfell-000000?style=for-the-badge&logo=meta&logoColor=00FF66" />
 </p>
 
 ### AI
