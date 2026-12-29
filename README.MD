@@ -46,6 +46,14 @@
 
 # Tech Stack
 
+### AI
+<p align="left">
+  <img src="https://img.shields.io/badge/Python-000000?style=for-the-badge&logo=python&logoColor=00FF66" alt="Python" />
+  <img src="https://img.shields.io/badge/PyTorch-000000?style=for-the-badge&logo=pytorch&logoColor=00FF66" alt="PyTorch" />
+  <img src="https://img.shields.io/badge/TensorFlow-000000?style=for-the-badge&logo=tensorflow&logoColor=00FF66" alt="TensorFlow" />
+  <img src="https://img.shields.io/badge/Weights_%26_Biases-000000?style=for-the-badge&logo=weightsandbiases&logoColor=00FF66" alt="Weights & Biases" />
+</p>
+
 ### Smart Contract Security and Protocols
 <p align="left">
   <img src="https://img.shields.io/badge/Solidity-000000?style=for-the-badge&logo=solidity&logoColor=00FF66" alt="Solidity" />
@@ -59,14 +67,6 @@
   <img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=00FF66" alt="Rust" />
   <img src="https://img.shields.io/badge/ZK--STARKs-000000?style=for-the-badge&logo=matrix&logoColor=00FF66" alt="ZK-STARKs" />
   <img src="https://img.shields.io/badge/Winterfell-000000?style=for-the-badge&logo=meta&logoColor=00FF66" alt="Winterfell" />
-</p>
-
-### AI
-<p align="left">
-  <img src="https://img.shields.io/badge/Python-000000?style=for-the-badge&logo=python&logoColor=00FF66" alt="Python" />
-  <img src="https://img.shields.io/badge/PyTorch-000000?style=for-the-badge&logo=pytorch&logoColor=00FF66" alt="PyTorch" />
-  <img src="https://img.shields.io/badge/TensorFlow-000000?style=for-the-badge&logo=tensorflow&logoColor=00FF66" alt="TensorFlow" />
-  <img src="https://img.shields.io/badge/Weights_%26_Biases-000000?style=for-the-badge&logo=weightsandbiases&logoColor=00FF66" alt="Weights & Biases" />
 </p>
 
 ### Frontend
