@@ -7,13 +7,13 @@
 
 ---
 
-<h2 align="center"><code>// ACTIVE_DIRECTIVES</code></h2>
+<h2 align="center">Focus Areas</h2>
 
 <div align="center">
   <table>
     <tr>
-      <td width="30%"><code><b>DOMAIN</b></code></td>
-      <td width="70%"><code><b>TARGET OBJECTIVE</b></code></td>
+      <td width="30%"><code><b>AREA</b></code></td>
+      <td width="70%"><code><b>FOCUS</b></code></td>
     </tr>
     <tr>
       <td><code>⚡ LLM / RAG</code></td>
@@ -80,4 +80,27 @@
 
 ### Backend and Databases
 <p align="left">
-  <img src="
+  <img src="https://img.shields.io/badge/Java-000000?style=for-the-badge&logo=java&logoColor=00FF66" alt="Java" />
+  <img src="https://img.shields.io/badge/Node.js-000000?style=for-the-badge&logo=nodedotjs&logoColor=00FF66" alt="Node.js" />
+  <img src="https://img.shields.io/badge/SQL-000000?style=for-the-badge&logo=mysql&logoColor=00FF66" alt="SQL" />
+  <img src="https://img.shields.io/badge/SQLite-000000?style=for-the-badge&logo=sqlite&logoColor=00FF66" alt="SQLite" />
+  <img src="https://img.shields.io/badge/RocksDB-000000?style=for-the-badge&logo=rocksdb&logoColor=00FF66" alt="RocksDB" />
+</p>
+
+---
+
+# GitHub Telemetry
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=ThomasHeim11&theme=dark&background=000000&border=00FF66&stroke=00FF66&ring=00FF66&fire=00FF66&currStreakNum=00FF66&sideNums=00FF66&sideTitle=00FF66&dates=00FF66" alt="GitHub Streak" />
+</p>
+
+---
+
+# Contact
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/thomas-heim11/" target="_blank" rel="noopener noreferrer">
+    <img src="https://img.shields.io/badge/LINKEDIN-000000?style=for-the-badge&logo=linkedin&logoColor=00FF66" alt="LinkedIn" />
+  </a>
+</p>
