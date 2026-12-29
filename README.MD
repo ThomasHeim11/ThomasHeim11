@@ -24,9 +24,10 @@
       <td><code>Neural network optimization and deep learning models</code></td>
     </tr>
     <tr>
-      <td><code>🛡️ WEB3 SEC</code></td>
+      <td><code>🛡️ BLOCKCHAIN SEC</code></td>
       <td><code>Smart contract protocol audits and exploit reporting</code></td>
     </tr>
+
     <tr>
       <td><code>🔐 ZK & PQC</code></td>
       <td><code>STARK provers (Winterfell/Rust) and post-quantum standards</code></td>
